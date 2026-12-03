@@ -2,7 +2,7 @@
   "insCode": "34074071043606558",
   "instrument_name": "دارونو",
   "source": "TSETMC",
-  "updated_at": "2026-12-02T06:38:37.439923+00:00",
+  "updated_at": "2026-12-03T06:57:17.837404+00:00",
   "market_data": {
     "closingPriceInfo": {
       "instrumentState": {
@@ -18,7 +18,7 @@
         "cEtavalTitle": "مجاز"
       },
       "instrument": null,
-      "lastHEven": 100752,
+      "lastHEven": 122936,
       "finalLastDate": 20261202,
       "nvt": 0.0,
       "mop": 0,
@@ -29,24 +29,24 @@
       "priceMax": 50801.0,
       "priceYesterday": 49322.0,
       "priceFirst": 50801.0,
-      "last": false,
+      "last": true,
       "id": 0,
       "insCode": "0",
       "dEven": 20261202,
-      "hEven": 100752,
+      "hEven": 122936,
       "pClosing": 50801.0,
       "iClose": false,
       "yClose": false,
       "pDrCotVal": 50801.0,
-      "zTotTran": 893.0,
-      "qTotTran5J": 16651706.0,
-      "qTotCap": 845923316506.0
+      "zTotTran": 1309.0,
+      "qTotTran5J": 19693356.0,
+      "qTotCap": 1000442178156.0
     }
   },
   "last_price": 50801.0,
   "closing_price": 50801.0,
-  "volume": 16651706.0,
-  "trade_value": 845923316506.0,
+  "volume": 19693356.0,
+  "trade_value": 1000442178156.0,
   "price_min": 50801.0,
   "price_max": 50801.0,
   "price_yesterday": 49322.0,
