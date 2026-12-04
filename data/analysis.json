@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T06:57:17.837404+00:00",
+  "updated_at": "2026-12-04T05:38:30.569544+00:00",
   "history_records": 60,
   "trend": "صعودی",
   "entry_status": "عدم ورود؛ شرایط کافی فراهم نیست",
@@ -29,7 +29,7 @@
   "distance_from_sma20_percent": 9.19,
   "distance_from_support_percent": 22.28,
   "distance_from_resistance_percent": 0.0,
-  "market_data_age_days": 1,
+  "market_data_age_days": 2,
   "market_data_freshness": "معتبر",
   "positive_factors": [
     "روند میان‌مدت صعودی است",
